@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg: #1a0a0a;
+  --bg2: #2a0f0f;
+  --bg3: #3a1515;
+  --card: #2f1010;
+  --border: rgba(220, 50, 50, 0.2);
+  --border2: rgba(220, 50, 50, 0.4);
+  --accent: #cc2200;
+  --accent2: #ff4422;
+  --green: #3fb950;
+  --yellow: #d29922;
+  --red: #ff6b6b;
+  --text: #f5f0f0;
+  --text2: #b89898;
+  --text3: #7a5555;
+  --font: 'Sora', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { font-family: var(--font); background: var(--bg); color: var(--text); overflow-x: hidden; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--bg3); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+button { cursor: pointer; font-family: var(--font); }
+input, select { font-family: var(--font); }
+a { text-decoration: none; color: inherit; }
